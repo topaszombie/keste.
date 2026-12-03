@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - run: unzip -q Keste.zip
+      - run: unzip -q Keste.zip1.zip
 
       - uses: actions/setup-java@v4
         with:
